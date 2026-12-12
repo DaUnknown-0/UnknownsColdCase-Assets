@@ -1,0 +1,185 @@
+{
+ "tag": "v1",
+ "files": [
+  {
+   "name": "cookies_art.hwp",
+   "size": 481549,
+   "sha256": "20c7876d159d43eb753271e489d5aa07a545ed241ba3b6c558a0541e6bae2755",
+   "files": 20
+  },
+  {
+   "name": "glacier_map.hwp",
+   "size": 9158693,
+   "sha256": "ea6cde4da4af2107919d0a331bf3e49365392ea29dbb5811bf396360cb45796c",
+   "files": 34
+  },
+  {
+   "name": "glacier_tasks.hwp",
+   "size": 11799098,
+   "sha256": "ad5574824ed9a95cca767cf6bf6519021af94118e65a99ecf31d0b9265320460",
+   "files": 181
+  },
+  {
+   "name": "hats_hw_conductor.hwp",
+   "size": 701562,
+   "sha256": "f28746ce50c06386080c703fd36792befe52cb4290a1a3024c3b31b48573a76e",
+   "files": 29
+  },
+  {
+   "name": "hats_hw_elf.hwp",
+   "size": 671910,
+   "sha256": "7af6b879615a5fcdc7c5a978a56245050c42bfea53111b769c68835ac68ab483",
+   "files": 29
+  },
+  {
+   "name": "hats_hw_giftbox.hwp",
+   "size": 681904,
+   "sha256": "9f1d9140412ebd4da4df7b4583cbd845d247759cc9f227d5dd31b06a8acd97ad",
+   "files": 29
+  },
+  {
+   "name": "hats_hw_gingerbread.hwp",
+   "size": 636784,
+   "sha256": "261ec84caac180b0ae4f71f9270167a63f55a277bb7cbbb81ad755ec859b1e55",
+   "files": 29
+  },
+  {
+   "name": "hats_hw_gondola.hwp",
+   "size": 705490,
+   "sha256": "6ba734f80d3d4f38d8e2fb529949d58c8b1e456d47ab86af8e533fc425a27ba5",
+   "files": 29
+  },
+  {
+   "name": "hats_hw_jackfrost.hwp",
+   "size": 832389,
+   "sha256": "b059afff8a2fabfcaadcb6e528597b4d5782d7d26e300ff1d38bbd88de0a146c",
+   "files": 29
+  },
+  {
+   "name": "hats_hw_krampus.hwp",
+   "size": 844602,
+   "sha256": "1c143234c78bbc4aaedbce4ea708933b6fb7935559396778797bd5da64af8e70",
+   "files": 29
+  },
+  {
+   "name": "hats_hw_lucia.hwp",
+   "size": 1234982,
+   "sha256": "8c55a338fb80488019acbb1c864d7dbe447054f6edca9f6d3cc6024dd60fafed",
+   "files": 29
+  },
+  {
+   "name": "hats_hw_lumberjack.hwp",
+   "size": 987872,
+   "sha256": "e3def761bd6ecbb53a00ca3ad2d4c2b6f9a4be4277af0049b49537fb1859cc36",
+   "files": 29
+  },
+  {
+   "name": "hats_hw_marketstall.hwp",
+   "size": 769208,
+   "sha256": "fcfbd62670d299cfdef60f2000da14896c33680abb612d83fe3ca3be0628f541",
+   "files": 29
+  },
+  {
+   "name": "hats_hw_nutcracker.hwp",
+   "size": 710261,
+   "sha256": "dd0cb7d288384687f80363381cc5924cd53a589889679dcf64d62e8456cc8807",
+   "files": 29
+  },
+  {
+   "name": "hats_hw_santa.hwp",
+   "size": 848832,
+   "sha256": "ab53268d3b7fb178368bae4f136770b51a70c37c490e026eb056d82245f8e6e7",
+   "files": 29
+  },
+  {
+   "name": "hats_hw_skipatrol.hwp",
+   "size": 761987,
+   "sha256": "5346f3ca7dd28b138c46109371a89cc7a278d4dbb9b9889420327de7e3feadcb",
+   "files": 29
+  },
+  {
+   "name": "hats_hw_snowglobe.hwp",
+   "size": 989409,
+   "sha256": "5f3b20dc5b81379b6cf488eb71698716048b434ceee14d83e5851e0676cfa071",
+   "files": 29
+  },
+  {
+   "name": "hats_hw_snowman.hwp",
+   "size": 682009,
+   "sha256": "c2dec219f87bc672edd938a3ea2f69c38fa9eddebd956a97a58d5a5cee498296",
+   "files": 29
+  },
+  {
+   "name": "hats_hw_snowqueen.hwp",
+   "size": 803752,
+   "sha256": "1160dec24876a8d2803cd9e7a4fe0ffcbad365d72ad05a8fffcd34aef5be7043",
+   "files": 29
+  },
+  {
+   "name": "hats_hw_sweep.hwp",
+   "size": 765909,
+   "sha256": "143269ad8d07fad1e2cb0912b17b46deed064d2a6bcebb94ef23310ef9373785",
+   "files": 29
+  },
+  {
+   "name": "hats_hw_tomte.hwp",
+   "size": 703432,
+   "sha256": "97a1076af17ea00be192b70118a0ece6edf54288f53a4b61be0c78d3ce36ca72",
+   "files": 29
+  },
+  {
+   "name": "hats_hw_xmassweater.hwp",
+   "size": 575780,
+   "sha256": "46ff58e32d4b7ae5dfac1bcacd44626cdce65a9e90bd7a27fd02005a496ed7ae",
+   "files": 29
+  },
+  {
+   "name": "hats_hw_xmastree.hwp",
+   "size": 677305,
+   "sha256": "17440bebdc59d9dedcb6909f793aa3c25e33264df320e237444443fd4659560b",
+   "files": 29
+  },
+  {
+   "name": "hats_hw_yeti.hwp",
+   "size": 662726,
+   "sha256": "770dd82450e883f91e080866c0ac76b6c09fa4228368664bb143b8f981a416e7",
+   "files": 29
+  },
+  {
+   "name": "krampusmarket_map.hwp",
+   "size": 11227785,
+   "sha256": "79686fa3c09caddf0f58502cb6df62427bb681886c33535e28b56fa886fac501",
+   "files": 43
+  },
+  {
+   "name": "pets_winter.hwp",
+   "size": 5898296,
+   "sha256": "e0ed2d147ac16d8db1e88f20f16f3a00c47b9ca739a05595a38075d6fb1fae39",
+   "files": 8
+  },
+  {
+   "name": "polarwinter_map.hwp",
+   "size": 12564885,
+   "sha256": "ae357189f8505ed5e5056bc9bcdfdc1cb43e146352214f180102012cfe19e5c8",
+   "files": 53
+  },
+  {
+   "name": "wmanor_map.hwp",
+   "size": 34164932,
+   "sha256": "da09f7864fa2c796c5956059ef46b66f2deb01c56150fc27d1b2bd906a31043d",
+   "files": 47
+  },
+  {
+   "name": "wmanor_summon.hwp",
+   "size": 3180213,
+   "sha256": "790eefd39c4fe78d8fee53692366c32a60ab0320342b728179f96c215f074fe9",
+   "files": 18
+  },
+  {
+   "name": "wmanor_tasks.hwp",
+   "size": 11726682,
+   "sha256": "395a123eae739e1b8dc366168809953af44afb5313add1a5f4c89efeec38c587",
+   "files": 292
+  }
+ ]
+}
