@@ -1,11 +1,17 @@
 {
- "tag": "v1",
+ "tag": "v2",
  "files": [
   {
    "name": "cookies_art.hwp",
-   "size": 481549,
-   "sha256": "20c7876d159d43eb753271e489d5aa07a545ed241ba3b6c558a0541e6bae2755",
+   "size": 844033,
+   "sha256": "2c3338f74026f12e7ef5153141c118877ca0340db0321ae0904cf5dfb6072afd",
    "files": 20
+  },
+  {
+   "name": "extras_art.hwp",
+   "size": 732683,
+   "sha256": "b3d31a05dd064455794591f521f8eb4bdefcccec99ee6ea159fd2b11cdd25a87",
+   "files": 10
   },
   {
    "name": "glacier_map.hwp",
