@@ -1,5 +1,5 @@
 {
- "tag": "v2",
+ "tag": "v3",
  "files": [
   {
    "name": "cookies_art.hwp",
@@ -159,9 +159,9 @@
   },
   {
    "name": "pets_winter.hwp",
-   "size": 5898296,
-   "sha256": "e0ed2d147ac16d8db1e88f20f16f3a00c47b9ca739a05595a38075d6fb1fae39",
-   "files": 8
+   "size": 7455528,
+   "sha256": "e4dde3ebe54179cb405504747b5baf653668b77fd214a30b63e341529c775a75",
+   "files": 10
   },
   {
    "name": "polarwinter_map.hwp",
