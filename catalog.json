@@ -1,5 +1,5 @@
 {
- "tag": "v3",
+ "tag": "v4",
  "files": [
   {
    "name": "cookies_art.hwp",
@@ -165,8 +165,8 @@
   },
   {
    "name": "polarwinter_map.hwp",
-   "size": 12564885,
-   "sha256": "ae357189f8505ed5e5056bc9bcdfdc1cb43e146352214f180102012cfe19e5c8",
+   "size": 12566385,
+   "sha256": "d1bbdce5133f634b1fbe75086dc92a1e43f22d7394fe5412caa4b3f8be2674c5",
    "files": 53
   },
   {
