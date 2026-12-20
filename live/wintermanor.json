@@ -1,0 +1,376 @@
+{
+ "format": 1,
+ "note": "Kartenpruefung 20.12.2026 (Cold Case). WM-1: Sperre des Rentiers nach Osten bis ueber die Hinterbeine (17,40..18,85). WM-4: die drei Weihnachtssterne an die Wand (Halle Nordwand, Gewaechshaus Suedwand, Gruft Westwand) und mit gesperrtem Motiv. WM-5: Sperren an Eisenbahn (0,5 m), Ski (0,4 m, an der Wand) und Schneeschaufel (0,3 m); Billardtisch-Sperre ans Bild (11,70..14,30 / 2,30..3,85). WM-6: Bild der Ueberwachungskonsole 0,28 m nach Norden (pivotY 0,1602), der Fuss endet am Konsolenpunkt, Sichtlinie unveraendert.",
+ "remove": {
+  "glass": [
+   [
+    [
+     14.1,
+     3.8
+    ],
+    [
+     14.1,
+     2.3
+    ],
+    [
+     11.7,
+     2.3
+    ],
+    [
+     11.7,
+     3.8
+    ]
+   ],
+   [
+    [
+     17.4,
+     -18.25
+    ],
+    [
+     18.2,
+     -18.25
+    ],
+    [
+     18.2,
+     -17.85
+    ],
+    [
+     17.4,
+     -17.85
+    ]
+   ]
+  ],
+  "props": [
+   {
+    "kind": "deko_weihnachtsstern_frei",
+    "atlas": 13,
+    "x": 0,
+    "y": 65,
+    "w": 146,
+    "h": 134,
+    "worldX": -2.906,
+    "worldY": 3.181,
+    "baseY": 3.3,
+    "footX0": -2.788,
+    "footX1": -2.113
+   },
+   {
+    "kind": "deko_skier",
+    "atlas": 13,
+    "x": 0,
+    "y": 596,
+    "w": 179,
+    "h": 299,
+    "worldX": -1.859,
+    "worldY": -7.119,
+    "baseY": -7,
+    "footX0": -1.741,
+    "footX1": -0.859
+   },
+   {
+    "kind": "deko_eisenbahn",
+    "atlas": 13,
+    "x": 462,
+    "y": 71,
+    "w": 155,
+    "h": 128,
+    "worldX": 12.516,
+    "worldY": 1.131,
+    "baseY": 1.25,
+    "footX0": 12.634,
+    "footX1": 13.366
+   },
+   {
+    "kind": "deko_schneeschaufel",
+    "atlas": 13,
+    "x": 966,
+    "y": 381,
+    "w": 164,
+    "h": 211,
+    "worldX": 17.887,
+    "worldY": 4.681,
+    "baseY": 4.8,
+    "footX0": 18.006,
+    "footX1": 18.794
+   },
+   {
+    "kind": "deko_weihnachtsstern_frei",
+    "atlas": 13,
+    "x": 0,
+    "y": 65,
+    "w": 146,
+    "h": 134,
+    "worldX": 27.544,
+    "worldY": 2.981,
+    "baseY": 3.1,
+    "footX0": 27.663,
+    "footX1": 28.337
+   },
+   {
+    "kind": "deko_weihnachtsstern_frei",
+    "atlas": 13,
+    "x": 0,
+    "y": 65,
+    "w": 146,
+    "h": 134,
+    "worldX": 27.244,
+    "worldY": -19.119,
+    "baseY": -19,
+    "footX0": 27.363,
+    "footX1": 28.037
+   }
+  ],
+  "consoleSprites": [
+   {
+    "key": "SurveillanceConsole",
+    "atlas": 5,
+    "x": 1727,
+    "y": 719,
+    "w": 224,
+    "h": 301,
+    "pivotX": 0.442,
+    "pivotY": 0.309
+   }
+  ]
+ },
+ "add": {
+  "glass": [
+   [
+    [
+     14.3,
+     3.85
+    ],
+    [
+     14.3,
+     2.3
+    ],
+    [
+     11.7,
+     2.3
+    ],
+    [
+     11.7,
+     3.85
+    ]
+   ],
+   [
+    [
+     17.4,
+     -18.25
+    ],
+    [
+     18.85,
+     -18.25
+    ],
+    [
+     18.85,
+     -17.85
+    ],
+    [
+     17.4,
+     -17.85
+    ]
+   ],
+   [
+    [
+     -2.745,
+     4.54
+    ],
+    [
+     -2.295,
+     4.54
+    ],
+    [
+     -2.295,
+     4.89
+    ],
+    [
+     -2.745,
+     4.89
+    ]
+   ],
+   [
+    [
+     -1.76,
+     -7.0
+    ],
+    [
+     -1.12,
+     -7.0
+    ],
+    [
+     -1.12,
+     -6.65
+    ],
+    [
+     -1.76,
+     -6.65
+    ]
+   ],
+   [
+    [
+     12.75,
+     1.25
+    ],
+    [
+     13.25,
+     1.25
+    ],
+    [
+     13.25,
+     1.5
+    ],
+    [
+     12.75,
+     1.5
+    ]
+   ],
+   [
+    [
+     18.25,
+     4.8
+    ],
+    [
+     18.55,
+     4.8
+    ],
+    [
+     18.55,
+     5.15
+    ],
+    [
+     18.25,
+     5.15
+    ]
+   ],
+   [
+    [
+     27.775,
+     2.21
+    ],
+    [
+     28.225,
+     2.21
+    ],
+    [
+     28.225,
+     2.56
+    ],
+    [
+     27.775,
+     2.56
+    ]
+   ],
+   [
+    [
+     27.215,
+     -18.67
+    ],
+    [
+     27.665,
+     -18.67
+    ],
+    [
+     27.665,
+     -18.32
+    ],
+    [
+     27.215,
+     -18.32
+    ]
+   ]
+  ],
+  "props": [
+   {
+    "kind": "deko_weihnachtsstern",
+    "atlas": 13,
+    "x": 0,
+    "y": 65,
+    "w": 146,
+    "h": 134,
+    "worldX": -2.976,
+    "worldY": 4.421,
+    "baseY": 4.54,
+    "footX0": -2.745,
+    "footX1": -2.295
+   },
+   {
+    "kind": "deko_skier",
+    "atlas": 13,
+    "x": 0,
+    "y": 596,
+    "w": 179,
+    "h": 299,
+    "worldX": -1.859,
+    "worldY": -7.119,
+    "baseY": -7.0,
+    "footX0": -1.76,
+    "footX1": -1.12
+   },
+   {
+    "kind": "deko_eisenbahn",
+    "atlas": 13,
+    "x": 462,
+    "y": 71,
+    "w": 155,
+    "h": 128,
+    "worldX": 12.516,
+    "worldY": 1.131,
+    "baseY": 1.25,
+    "footX0": 12.75,
+    "footX1": 13.25
+   },
+   {
+    "kind": "deko_schneeschaufel",
+    "atlas": 13,
+    "x": 966,
+    "y": 381,
+    "w": 164,
+    "h": 211,
+    "worldX": 17.887,
+    "worldY": 4.681,
+    "baseY": 4.8,
+    "footX0": 18.25,
+    "footX1": 18.55
+   },
+   {
+    "kind": "deko_weihnachtsstern",
+    "atlas": 13,
+    "x": 0,
+    "y": 65,
+    "w": 146,
+    "h": 134,
+    "worldX": 27.544,
+    "worldY": 2.091,
+    "baseY": 2.21,
+    "footX0": 27.775,
+    "footX1": 28.225
+   },
+   {
+    "kind": "deko_weihnachtsstern",
+    "atlas": 13,
+    "x": 0,
+    "y": 65,
+    "w": 146,
+    "h": 134,
+    "worldX": 26.984,
+    "worldY": -18.789,
+    "baseY": -18.67,
+    "footX0": 27.215,
+    "footX1": 27.665
+   }
+  ],
+  "consoleSprites": [
+   {
+    "key": "SurveillanceConsole",
+    "atlas": 5,
+    "x": 1727,
+    "y": 719,
+    "w": 224,
+    "h": 301,
+    "pivotX": 0.442,
+    "pivotY": 0.1602
+   }
+  ]
+ }
+}
