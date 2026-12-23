@@ -1,5 +1,5 @@
 {
- "tag": "v8",
+ "tag": "v9",
  "files": [
   {
    "name": "cookies_art.hwp",
@@ -165,8 +165,8 @@
   },
   {
    "name": "krampusmarket_map.hwp",
-   "size": 11227785,
-   "sha256": "79686fa3c09caddf0f58502cb6df62427bb681886c33535e28b56fa886fac501",
+   "size": 11775566,
+   "sha256": "3d614b6e0ccd54c4e4b6fb96445ce5a2699c4a9d6b5623280a71eeb0205800cf",
    "files": 43
   },
   {
