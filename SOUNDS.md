@@ -34,3 +34,9 @@ and synthesised sounds are not listed.
 - "Washing machine drain sound - water draininig", https://freesound.org/s/810712/, CC0 1.0 (Intro Hollowmere Winter)
 - "Zapping - High Voltage Electricity Buzz Isolated", https://freesound.org/s/740198/, CC0 1.0 (Intro Krampus Market, Intro Hollowmere Winter)
 - Animal recording by craigsmith, https://freesound.org/s/437980/, CC0 1.0 (Intro Krampus Market)
+
+## Sounds during the game
+
+- "Adult Male Hiccup", https://freesound.org/s/250140/, CC0 1.0 (hiccup)
+- "Cookie Crunch.wav", https://freesound.org/s/444786/, CC0 1.0 (munch_treat)
+- "R04-59-Short Bell Tolls.wav", https://freesound.org/s/479985/, CC0 1.0 (krampus_bell)

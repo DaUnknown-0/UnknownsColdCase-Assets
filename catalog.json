@@ -1,5 +1,5 @@
 {
- "tag": "v7",
+ "tag": "v8",
  "files": [
   {
    "name": "cookies_art.hwp",
@@ -180,6 +180,12 @@
    "size": 12566385,
    "sha256": "d1bbdce5133f634b1fbe75086dc92a1e43f22d7394fe5412caa4b3f8be2674c5",
    "files": 53
+  },
+  {
+   "name": "sfx.hwp",
+   "size": 60257,
+   "sha256": "155b0ac8e137540a58505690011236628290d4193f74afa43ca439b512c323a1",
+   "files": 3
   },
   {
    "name": "wmanor_map.hwp",
