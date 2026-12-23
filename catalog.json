@@ -1,5 +1,5 @@
 {
- "tag": "v9",
+ "tag": "v10",
  "files": [
   {
    "name": "cookies_art.hwp",
@@ -15,8 +15,8 @@
   },
   {
    "name": "glacier_map.hwp",
-   "size": 9158693,
-   "sha256": "ea6cde4da4af2107919d0a331bf3e49365392ea29dbb5811bf396360cb45796c",
+   "size": 9490138,
+   "sha256": "1b4d485761331da41364f92e7a862fad6568147a7bb1d81350ef043211f79687",
    "files": 34
   },
   {
@@ -177,8 +177,8 @@
   },
   {
    "name": "polarwinter_map.hwp",
-   "size": 12566385,
-   "sha256": "d1bbdce5133f634b1fbe75086dc92a1e43f22d7394fe5412caa4b3f8be2674c5",
+   "size": 13834863,
+   "sha256": "127838050125bdc44d39d61b6cc7bf3252c75f6245f16247c557c247e996deea",
    "files": 53
   },
   {
