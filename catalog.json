@@ -1,5 +1,5 @@
 {
- "tag": "v5",
+ "tag": "v6",
  "files": [
   {
    "name": "cookies_art.hwp",
@@ -150,6 +150,18 @@
    "size": 662726,
    "sha256": "770dd82450e883f91e080866c0ac76b6c09fa4228368664bb143b8f981a416e7",
    "files": 29
+  },
+  {
+   "name": "intro_krampusmarket.hwp",
+   "size": 33878851,
+   "sha256": "886880b5253143ba960ddb68d96c1f111e231c083dda54b33cd250608d6077bd",
+   "files": 771
+  },
+  {
+   "name": "intro_wintermanor.hwp",
+   "size": 31697697,
+   "sha256": "c9acff63db09808deb5e5652bb619424410c5eb16498df0ce8d65846f01ac3b9",
+   "files": 1011
   },
   {
    "name": "krampusmarket_map.hwp",
