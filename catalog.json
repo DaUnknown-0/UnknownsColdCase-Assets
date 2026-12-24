@@ -1,5 +1,5 @@
 {
- "tag": "v11",
+ "tag": "v12",
  "files": [
   {
    "name": "cookies_art.hwp",
@@ -27,129 +27,129 @@
   },
   {
    "name": "hats_hw_conductor.hwp",
-   "size": 701562,
-   "sha256": "f28746ce50c06386080c703fd36792befe52cb4290a1a3024c3b31b48573a76e",
-   "files": 29
+   "size": 632486,
+   "sha256": "0e4c281cd0865e5034fc4b4d385474d52955fd4954e735f965f6ba94d90d750d",
+   "files": 30
   },
   {
    "name": "hats_hw_elf.hwp",
-   "size": 671910,
-   "sha256": "7af6b879615a5fcdc7c5a978a56245050c42bfea53111b769c68835ac68ab483",
-   "files": 29
+   "size": 748037,
+   "sha256": "e9ed8fa579130ebec9ba0ea7448213baafd11753c0d37c92f9b58dbfd33685ea",
+   "files": 30
   },
   {
    "name": "hats_hw_giftbox.hwp",
-   "size": 681904,
-   "sha256": "9f1d9140412ebd4da4df7b4583cbd845d247759cc9f227d5dd31b06a8acd97ad",
-   "files": 29
+   "size": 805941,
+   "sha256": "3e33b93adb958a079bee9442ea08225f492a784b700f67b70120fca50f843727",
+   "files": 30
   },
   {
    "name": "hats_hw_gingerbread.hwp",
-   "size": 636784,
-   "sha256": "261ec84caac180b0ae4f71f9270167a63f55a277bb7cbbb81ad755ec859b1e55",
+   "size": 689462,
+   "sha256": "0e4d4ac02e90ba78ca32f3a5c7862d5153de09281fb621ce4769c9cb21590660",
    "files": 29
   },
   {
    "name": "hats_hw_gondola.hwp",
-   "size": 705490,
-   "sha256": "6ba734f80d3d4f38d8e2fb529949d58c8b1e456d47ab86af8e533fc425a27ba5",
-   "files": 29
+   "size": 720047,
+   "sha256": "6e53ee15c32f44b22a1b6870049d3c278977c1bb53c396171609cdc0c2a6eb30",
+   "files": 30
   },
   {
    "name": "hats_hw_jackfrost.hwp",
-   "size": 832389,
-   "sha256": "b059afff8a2fabfcaadcb6e528597b4d5782d7d26e300ff1d38bbd88de0a146c",
-   "files": 29
+   "size": 1005156,
+   "sha256": "df81b67552b6647e0dc2675312256dc36c65a142e681bf5e4089c48d093db75f",
+   "files": 30
   },
   {
    "name": "hats_hw_krampus.hwp",
-   "size": 844602,
-   "sha256": "1c143234c78bbc4aaedbce4ea708933b6fb7935559396778797bd5da64af8e70",
-   "files": 29
+   "size": 976757,
+   "sha256": "6150e0e5766bebc5acb54c8275f23ee63c8ddb74b678a2f3e1e04b49ab396a9c",
+   "files": 30
   },
   {
    "name": "hats_hw_lucia.hwp",
-   "size": 1234982,
-   "sha256": "8c55a338fb80488019acbb1c864d7dbe447054f6edca9f6d3cc6024dd60fafed",
-   "files": 29
+   "size": 643405,
+   "sha256": "a121a1a6d89ef34cce4640bad9a2d6cbfcf20014ea96bd998d780fa3518552f8",
+   "files": 30
   },
   {
    "name": "hats_hw_lumberjack.hwp",
-   "size": 987872,
-   "sha256": "e3def761bd6ecbb53a00ca3ad2d4c2b6f9a4be4277af0049b49537fb1859cc36",
-   "files": 29
+   "size": 818936,
+   "sha256": "56e070fd835aff4802f9e913394fd51fc95351d054ad9bcbca6080a9398c6919",
+   "files": 30
   },
   {
    "name": "hats_hw_marketstall.hwp",
-   "size": 769208,
-   "sha256": "fcfbd62670d299cfdef60f2000da14896c33680abb612d83fe3ca3be0628f541",
-   "files": 29
+   "size": 755470,
+   "sha256": "af3c59533f2f0c096ed247711f463eb28c90ae54fda41e761cd7f1a73712a7d1",
+   "files": 30
   },
   {
    "name": "hats_hw_nutcracker.hwp",
-   "size": 710261,
-   "sha256": "dd0cb7d288384687f80363381cc5924cd53a589889679dcf64d62e8456cc8807",
-   "files": 29
+   "size": 689721,
+   "sha256": "0191f6b596d9771a24ba9feb9decf2bbdad00803a0ae8e68ca4a8c2a24577186",
+   "files": 30
   },
   {
    "name": "hats_hw_santa.hwp",
-   "size": 848832,
-   "sha256": "ab53268d3b7fb178368bae4f136770b51a70c37c490e026eb056d82245f8e6e7",
-   "files": 29
+   "size": 864591,
+   "sha256": "f6a6fc9ab340a774e4dfe36daffd85bb78d96ace02654b9253d8e9ad15d372ba",
+   "files": 30
   },
   {
    "name": "hats_hw_skipatrol.hwp",
-   "size": 761987,
-   "sha256": "5346f3ca7dd28b138c46109371a89cc7a278d4dbb9b9889420327de7e3feadcb",
-   "files": 29
+   "size": 826812,
+   "sha256": "4121362689f04fed22240f6b2831b8417d2a6291b12020a13857de5c42085e4a",
+   "files": 30
   },
   {
    "name": "hats_hw_snowglobe.hwp",
-   "size": 989409,
-   "sha256": "5f3b20dc5b81379b6cf488eb71698716048b434ceee14d83e5851e0676cfa071",
-   "files": 29
+   "size": 693038,
+   "sha256": "81146d4071a8d6d95f9255157b3d63910cfc60c562121a09088da12aac956aaf",
+   "files": 30
   },
   {
    "name": "hats_hw_snowman.hwp",
-   "size": 682009,
-   "sha256": "c2dec219f87bc672edd938a3ea2f69c38fa9eddebd956a97a58d5a5cee498296",
-   "files": 29
+   "size": 694756,
+   "sha256": "848cd67ea31a8b7376503d66e250df34deeaec9ca84d14b8d7a09154dafff8ed",
+   "files": 30
   },
   {
    "name": "hats_hw_snowqueen.hwp",
-   "size": 803752,
-   "sha256": "1160dec24876a8d2803cd9e7a4fe0ffcbad365d72ad05a8fffcd34aef5be7043",
-   "files": 29
+   "size": 1014369,
+   "sha256": "42cc1167a47e71933ba015f3bc0d14c64b959f885bf7a567219f83f555a39b32",
+   "files": 30
   },
   {
    "name": "hats_hw_sweep.hwp",
-   "size": 765909,
-   "sha256": "143269ad8d07fad1e2cb0912b17b46deed064d2a6bcebb94ef23310ef9373785",
-   "files": 29
+   "size": 588687,
+   "sha256": "43bb866e6ffc507083a45a2d8b9f95561d637e25955d7400aff3c1ecc452154a",
+   "files": 30
   },
   {
    "name": "hats_hw_tomte.hwp",
-   "size": 703432,
-   "sha256": "97a1076af17ea00be192b70118a0ece6edf54288f53a4b61be0c78d3ce36ca72",
-   "files": 29
+   "size": 995339,
+   "sha256": "4ea56ec2d652f5ba189f806ce17d95b49bb28267b0cb2fc17c03ffce4e530fa1",
+   "files": 30
   },
   {
    "name": "hats_hw_xmassweater.hwp",
-   "size": 575780,
-   "sha256": "46ff58e32d4b7ae5dfac1bcacd44626cdce65a9e90bd7a27fd02005a496ed7ae",
-   "files": 29
+   "size": 649945,
+   "sha256": "8f4e1a7fff2cf8cd1f275dfc77d89aa561ea3ceb276c2e591f3411d8c2020218",
+   "files": 30
   },
   {
    "name": "hats_hw_xmastree.hwp",
-   "size": 677305,
-   "sha256": "17440bebdc59d9dedcb6909f793aa3c25e33264df320e237444443fd4659560b",
-   "files": 29
+   "size": 722072,
+   "sha256": "0c38f3484c009bcc20831c0b50139e5ed182933081a344bb264676c66cc0792a",
+   "files": 30
   },
   {
    "name": "hats_hw_yeti.hwp",
-   "size": 662726,
-   "sha256": "770dd82450e883f91e080866c0ac76b6c09fa4228368664bb143b8f981a416e7",
-   "files": 29
+   "size": 1220346,
+   "sha256": "a33213078ff2e8066e084c90f30c533f06ff171c73d54df42fd669ff10a68ce9",
+   "files": 30
   },
   {
    "name": "intro_krampusmarket.hwp",
