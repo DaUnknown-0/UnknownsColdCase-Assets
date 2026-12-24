@@ -1,10 +1,10 @@
 {
- "tag": "v10",
+ "tag": "v11",
  "files": [
   {
    "name": "cookies_art.hwp",
-   "size": 844033,
-   "sha256": "2c3338f74026f12e7ef5153141c118877ca0340db0321ae0904cf5dfb6072afd",
+   "size": 856411,
+   "sha256": "cdc80c25c774d193bc587e41560a3b51b2683fe4004e10dbbf2af5408d87ba59",
    "files": 20
   },
   {
@@ -189,8 +189,8 @@
   },
   {
    "name": "wmanor_map.hwp",
-   "size": 34164932,
-   "sha256": "da09f7864fa2c796c5956059ef46b66f2deb01c56150fc27d1b2bd906a31043d",
+   "size": 29150263,
+   "sha256": "92c52cc4ff326f2a56e18f6e9b263d9b5ffd101d8c7486edc4cd722419afae29",
    "files": 47
   },
   {
